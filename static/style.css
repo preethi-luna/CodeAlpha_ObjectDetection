@@ -1,0 +1,31 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 12px 25px;
+    background: white;
+    color: #667eea;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+video {
+    display: block;
+    width: 80%;
+    max-width: 640px;
+    margin: 20px auto;
+    border: 3px solid white;
+    border-radius: 12px;
+}
